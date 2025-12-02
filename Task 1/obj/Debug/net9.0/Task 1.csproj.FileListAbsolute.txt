@@ -1,0 +1,4 @@
+D:\grizz\OneDrive\Desktop\Workshop 6\Task 1\obj\Debug\net9.0\Task 1.GeneratedMSBuildEditorConfig.editorconfig
+D:\grizz\OneDrive\Desktop\Workshop 6\Task 1\obj\Debug\net9.0\Task 1.AssemblyInfoInputs.cache
+D:\grizz\OneDrive\Desktop\Workshop 6\Task 1\obj\Debug\net9.0\Task 1.AssemblyInfo.cs
+D:\grizz\OneDrive\Desktop\Workshop 6\Task 1\obj\Debug\net9.0\Task 1.csproj.CoreCompileInputs.cache
